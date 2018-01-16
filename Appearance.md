@@ -45,9 +45,9 @@ To edit default appearance for all alerts in the application you should edit `St
 >
 > To make `titleFont` to be system font of size 17 and weight Regular do the following:
 >
->> ```swift
->> StatusAlert.Appearance.titleFont = UIFont.systemFont(ofSize: 17, weight: UIFontWeightRegular)
->> ```
+> ```swift
+> StatusAlert.Appearance.titleFont = UIFont.systemFont(ofSize: 17, weight: UIFontWeightRegular)
+> ```
 
 After that all alert will have this appearance unless you change it for specific instance.
 
@@ -59,8 +59,8 @@ To change appearance of the single alert edit alert's `appearance` property.
 >
 > To make `titleFont` to be system font of size 17 and weight Regular do the following:
 >
->> ```swift
->> alert.appearance.titleFont = UIFont.systemFont(ofSize: 17, weight: UIFontWeightRegular)
->> ```
+> ```swift
+> alert.appearance.titleFont = UIFont.systemFont(ofSize: 17, weight: UIFontWeightRegular)
+> ```
 
 After that this `alert` will have different appearance, but the other alert's appearance will not be affected.
