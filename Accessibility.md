@@ -1,12 +1,10 @@
-# Accessibility
-
 iOS offers accessibility features for people with disabilities. StatusAlert supports some of them. To learn how to use them read on.
 
 ## Reduce Transparency
 
 If "Reduce Transparency" mode is on, all blur effects will be disabled regardless of your code. 
 
-By default, StatusAlert uses blurred background. To provide custom background color to use in "Reduce Transparency" mode you can set `backgroundColor` property for [alert appearance](https://github.com/LowKostKustomz/StatusAlert/wiki/Appearance).
+By default, StatusAlert uses blurred background. To provide custom background color to use in "Reduce Transparency" mode you can set `backgroundColor` property for alert appearance ([See Appearance for more details](https://github.com/LowKostKustomz/StatusAlert/wiki/Appearance)).
 
 ## VoiceOver
 
