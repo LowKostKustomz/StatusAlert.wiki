@@ -1,5 +1,3 @@
-# Appearance
-
 StatusAlert's appearance presented as `StatusAlert.Appearance`. It has `common` property, which contains default appearance settings for all newly created alerts. 
 
 ## All appearance properties
@@ -37,7 +35,7 @@ public var backgroundColor: UIColor
 > Used as alert's background color.
 >
 > **NOTE**
->> Used only if "Reduce transparency" mode is on.
+>> Used only if "Reduce transparency" mode is on ([See Accessibility for more details](https://github.com/LowKostKustomz/StatusAlert/wiki/Accessibility)).
 
 ## Common appearance
 
