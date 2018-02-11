@@ -13,9 +13,9 @@ By default, StatusAlert uses blurred background. To provide custom background co
 To provide message to be announced when alert appears use alert's `accessibilityAnnouncement` property.
 
 > **EXAMPLE**
->
-> ```swift
-> alert.accessibilityAnnouncement = "StatusAlert is successfully shown, congratulations!"
-> ```
+
+```swift
+alert.accessibilityAnnouncement = "StatusAlert is successfully shown, congratulations!"
+```
 
 This message will be pronounced at once alert did appear.
