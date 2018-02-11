@@ -1,4 +1,4 @@
-![Author StatusAlert](https://assets.gitlab-static.net/ZEBSTER/FrameworksAssets/raw/master/StatusAlert/StatusAlertHeader.png)
+![StatusAlert](https://assets.gitlab-static.net/ZEBSTER/FrameworksAssets/raw/master/StatusAlert/StatusAlertHeader.png)
 
 There are tons of reasons to show some success/failure/warning message in any iOS application. But it is not the best practice to interrupt user flow on such an insignificant occasion. 
 
