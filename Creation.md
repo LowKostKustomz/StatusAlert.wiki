@@ -1,10 +1,11 @@
 To create instance of `StatusAlert` call `instantiate` method
 
 ```swift
-public static func instantiate(withImage image: UIImage?,
-                               title: String?,
-                               message: String?,
-                               canBePickedOrDismissed: Bool = false) -> StatusAlert
+public static func instantiate(
+    withImage image: UIImage?,
+    title: String?,
+    message: String?,
+    canBePickedOrDismissed: Bool = false) -> StatusAlert
 ```
 
 > **NOTE**
