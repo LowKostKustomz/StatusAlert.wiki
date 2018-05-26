@@ -5,7 +5,8 @@ public static func instantiate(
     withImage image: UIImage?,
     title: String?,
     message: String?,
-    canBePickedOrDismissed: Bool = false) -> StatusAlert
+    canBePickedOrDismissed: Bool = false
+    ) -> StatusAlert
 ```
 
 > **NOTE**
