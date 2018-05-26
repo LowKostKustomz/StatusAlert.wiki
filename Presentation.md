@@ -23,3 +23,9 @@ Position in presenter, `top`, `center` or `bottom`.
 Offset from vertical position in view.
 
 > Default value is 0.
+
+### Multiple presentations behavior
+
+How alert should behave when another one already presented.
+
+> Default value is `dismissCurrentlyPresented `
