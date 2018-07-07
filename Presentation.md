@@ -28,4 +28,13 @@ Offset from vertical position in view.
 
 How alert should behave when another one already presented.
 
-> Default value is `dismissCurrentlyPresented `
+> Default value is `dismissCurrentlyPresented`.
+
+### Showing duration
+
+How long alert should be presented.
+
+> Default value is `2`.
+
+> **NOTE**
+>> This time should include fade animation duration (which is `UINavigationControllerHideShowBarDuration`).
