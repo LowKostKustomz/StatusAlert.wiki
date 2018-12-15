@@ -37,6 +37,14 @@ public var backgroundColor: UIColor
 > **NOTE**
 >> Used only if "Reduce transparency" mode is on ([See Accessibility for more details](https://github.com/LowKostKustomz/StatusAlert/wiki/Accessibility)).
 
+### Blur style
+
+```swift
+public var blurStyle: UIBlurEffect.Style
+```
+
+> Used if blur is available.
+
 ## Common appearance
 
 To edit default appearance for all alerts in the application you should edit `StatusAlert.Appearance.common`.
